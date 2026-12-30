@@ -1,8 +1,12 @@
-![hero](./assets/hero.svg?v=1)
-![about-life](./assets/about-life.svg?v=1)
-![stack](./assets/stack.svg?v=1)
-![id-dashboard](./assets/id-dashboard.svg?v=1)
-![connect](./assets/connect.svg?v=1)
+![hero](./hero.svg?v=2)
+
+![about-life](./about-life.svg?v=2)
+
+![stack](./stack.svg?v=2)
+
+![id-dashboard](./id-dashboard.svg?v=2)
+
+![connect](./connect.svg?v=2)
 
 ## Projects
 
